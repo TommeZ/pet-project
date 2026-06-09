@@ -1,9 +1,9 @@
 repos:
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v3.11.0
+    rev: v3.12.0
     hooks:
       - id: commitizen
-        language_version: "python3.12"
+        language_version: "python3"
         stages: ["commit-msg"]
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v3.2.0
@@ -27,6 +27,6 @@ repos:
         entry: backend/.venv/bin/mypy
         exclude: settings.py
         language: python
-        language_version: python3.12
+        language_version: python3
         types: ["python"]
         require_serial: true
